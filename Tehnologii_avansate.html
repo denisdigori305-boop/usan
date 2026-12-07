@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tehnologiile informaționale</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#1e293b;background:#f1f5f9}
+header{background:linear-gradient(135deg,#1d4ed8,#0f766e);color:#fff;text-align:center;padding:1.5rem 1rem}
+header h1{margin:0;font-size:2rem}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:1rem 0 0;padding:0}
+nav a{color:#fff;text-decoration:none;padding:.4rem 1rem;border-radius:999px;background:rgba(255,255,255,.18);transition:background .2s}
+nav a:hover,nav a:focus{background:#fff;color:#1d4ed8}
+main{max-width:960px;margin:2rem auto;padding:0 1rem}
+section{background:#fff;border-radius:12px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+h2{color:#1d4ed8;margin-top:0}
+h3{color:#0f766e;margin-bottom:.5rem}
+a{color:#0f766e}
+.toc{display:flex;gap:1rem;flex-wrap:wrap;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+figure{margin:0;text-align:center}
+.pic{width:100%;height:auto;display:block;border-radius:10px;filter:grayscale(100%);transition:filter .4s,transform .4s,box-shadow .4s}
+figure a:hover .pic,figure a:focus .pic,.pic:hover{filter:none;transform:scale(1.05) rotate(-1deg);box-shadow:0 10px 24px rgba(0,0,0,.3)}
+figcaption{font-size:.9rem;margin-top:.5rem}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.video-wrap{position:relative;width:100%;padding-top:56.25%;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.15);background:#000;cursor:pointer}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72);transition:filter .3s}
+.video-wrap:hover .video-thumb,.video-wrap:focus-visible .video-thumb{filter:brightness(.5)}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(185,28,28,.92);border:3px solid #fff;color:#fff;font-size:1.4rem;display:flex;align-items:center;justify-content:center;transition:transform .2s;pointer-events:none}
+.video-wrap:hover .play-btn,.video-wrap:focus-visible .play-btn{transform:translate(-50%,-50%) scale(1.1)}
+.video-wrap:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+.back{display:inline-block;margin-top:1rem;font-weight:bold}
+footer{text-align:center;padding:1rem;color:#475569;font-size:.9rem}
+/* Formular */
+fieldset{border:1px solid #cbd5e1;border-radius:10px;margin:0 0 1rem;padding:1rem}
+legend{font-weight:bold;color:#0f766e;padding:0 .5rem}
+.camp{margin-bottom:.9rem}
+.camp label{display:block;font-weight:bold;margin-bottom:.25rem}
+input[type=text],input[type=email],input[type=password],input[type=tel],input[type=date],textarea{width:100%;padding:.5rem;border:1px solid #94a3b8;border-radius:6px;font:inherit}
+input:focus,textarea:focus,button:focus-visible{outline:3px solid #facc15;outline-offset:1px}
+fieldset.optiuni{border:0;padding:0;margin-bottom:.9rem}
+fieldset.optiuni legend{color:#1e293b;padding:0}
+.optiuni label{display:inline-block;margin-right:1rem}
+.butoane{display:flex;gap:.75rem;flex-wrap:wrap}
+button{padding:.6rem 1.4rem;border:0;border-radius:999px;font:inherit;font-weight:bold;cursor:pointer}
+button[type=submit]{background:#1d4ed8;color:#fff}
+button[type=reset]{background:#e2e8f0;color:#1e293b}
+#mesaj{margin-top:1rem;padding:.75rem;border-radius:8px;font-weight:bold}
+#mesaj.ok{background:#dcfce7;color:#166534}
+#mesaj.eroare{background:#fee2e2;color:#991b1b}
+</style>
+</head>
+<body>
+
+<header id="sus">
+  <h1>Tehnologiile informaționale</h1>
+  <nav aria-label="Meniu principal">
+    <ul>
+      <li><a href="#acasa">Acasă</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#inscriere">Înscriere</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="acasa">
+    <h2>Introducere</h2>
+    <p>Tehnologiile informaționale (TI) reunesc hardware-ul, software-ul, rețelele și sistemele prin care informațiile sunt colectate, stocate, prelucrate și transmise. Ele stau la baza comunicării moderne, a educației digitale și a majorității serviciilor pe care le folosim zilnic.</p>
+    <p>Pe acest site vei descoperi principalele domenii ale TI, într-o galerie vizuală și în două materiale video, și vei afla cum poți lua legătura cu echipa noastră fictivă.</p>
+    <p>Pentru o prezentare generală a subiectului, consultă <a href="https://ro.wikipedia.org/wiki/Tehnologia_informației" target="_blank" rel="noopener">articolul despre tehnologia informației de pe Wikipedia</a>.</p>
+    <p><a href="#galerie">Vezi galeria de imagini →</a> &nbsp; <a href="#video">Vezi materialele video →</a> &nbsp; <a href="#contact">Contactează-ne →</a></p>
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+  <section id="galerie">
+    <h2>Galerie de imagini</h2>
+    <p>Galeria conține nouă ilustrații grupate pe trei teme. Patru imagini sunt hyperlinkuri către pagini externe. Treceți cursorul peste o imagine pentru a vedea efectele vizuale.</p>
+    <nav class="toc" aria-label="Secțiuni galerie">
+      <a href="#hardware">Hardware</a>
+      <a href="#software">Software</a>
+      <a href="#retele">Rețele</a>
+    </nav>
+
+    <h3 id="hardware">Hardware</h3>
+    <div class="gallery">
+      <figure>
+        <a href="https://en.wikipedia.org/wiki/Computer_hardware" target="_blank" rel="noopener">
+          <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Calculator desktop cu monitor și tastatură"><rect width="400" height="280" fill="#dbeafe"/><rect x="90" y="40" width="220" height="150" rx="10" fill="#1e3a8a"/><rect x="104" y="54" width="192" height="122" fill="#60a5fa"/><rect x="180" y="190" width="40" height="22" fill="#1e3a8a"/><rect x="130" y="212" width="140" height="12" rx="4" fill="#1e3a8a"/><rect x="300" y="150" width="60" height="50" rx="4" fill="#334155"/></svg>
+        </a>
+        <figcaption>Calculatorul și componentele sale fizice</figcaption>
+      </figure>
+      <figure>
+        <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Telefon mobil inteligent"><rect width="400" height="280" fill="#ccfbf1"/><rect x="150" y="30" width="100" height="220" rx="16" fill="#134e4a"/><rect x="160" y="50" width="80" height="180" fill="#5eead4"/><circle cx="200" cy="245" r="6" fill="#134e4a"/><rect x="172" y="70" width="56" height="10" rx="3" fill="#0f766e"/><rect x="172" y="90" width="56" height="60" rx="6" fill="#14b8a6"/></svg>
+        <figcaption>Dispozitive mobile inteligente</figcaption>
+      </figure>
+      <figure>
+        <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Server de rețea montat în rack, cu lumini indicatoare"><rect width="400" height="280" fill="#e2e8f0"/><rect x="110" y="40" width="180" height="60" rx="6" fill="#334155"/><rect x="110" y="110" width="180" height="60" rx="6" fill="#334155"/><rect x="110" y="180" width="180" height="60" rx="6" fill="#334155"/><circle cx="130" cy="70" r="6" fill="#4ade80"/><circle cx="130" cy="140" r="6" fill="#facc15"/><circle cx="130" cy="210" r="6" fill="#4ade80"/><rect x="150" y="62" width="100" height="8" rx="3" fill="#64748b"/><rect x="150" y="132" width="100" height="8" rx="3" fill="#64748b"/><rect x="150" y="202" width="100" height="8" rx="3" fill="#64748b"/></svg>
+        <figcaption>Servere și centre de date</figcaption>
+      </figure>
+    </div>
+
+    <h3 id="software">Software și programare</h3>
+    <div class="gallery">
+      <figure>
+        <a href="https://en.wikipedia.org/wiki/Computer_programming" target="_blank" rel="noopener">
+          <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Fereastră de cod sursă colorat"><rect width="400" height="280" fill="#1e293b"/><rect x="30" y="30" width="340" height="220" rx="10" fill="#0f172a"/><circle cx="50" cy="48" r="6" fill="#f87171"/><circle cx="70" cy="48" r="6" fill="#fbbf24"/><circle cx="90" cy="48" r="6" fill="#4ade80"/><rect x="55" y="80" width="150" height="10" rx="4" fill="#c084fc"/><rect x="75" y="100" width="200" height="10" rx="4" fill="#60a5fa"/><rect x="75" y="120" width="120" height="10" rx="4" fill="#4ade80"/><rect x="55" y="140" width="60" height="10" rx="4" fill="#f472b6"/><rect x="75" y="160" width="170" height="10" rx="4" fill="#fbbf24"/><rect x="55" y="180" width="30" height="10" rx="4" fill="#c084fc"/></svg>
+        </a>
+        <figcaption>Scrierea programelor</figcaption>
+      </figure>
+      <figure>
+        <a href="https://en.wikipedia.org/wiki/Database" target="_blank" rel="noopener">
+          <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Simbol de bază de date, cilindri suprapuși"><rect width="400" height="280" fill="#fef3c7"/><path d="M90 70V210a110 30 0 0 0 220 0V70z" fill="#f59e0b"/><ellipse cx="200" cy="70" rx="110" ry="30" fill="#fbbf24"/><path d="M90 130a110 30 0 0 0 220 0" fill="none" stroke="#92400e" stroke-width="3"/><path d="M90 170a110 30 0 0 0 220 0" fill="none" stroke="#92400e" stroke-width="3"/></svg>
+        </a>
+        <figcaption>Baze de date</figcaption>
+      </figure>
+      <figure>
+        <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Cip electronic cu rețea neuronală, simbol pentru inteligența artificială"><rect width="400" height="280" fill="#fae8ff"/><rect x="130" y="70" width="140" height="140" rx="14" fill="#a21caf"/><g stroke="#a21caf" stroke-width="6"><line x1="160" y1="70" x2="160" y2="40"/><line x1="200" y1="70" x2="200" y2="40"/><line x1="240" y1="70" x2="240" y2="40"/><line x1="160" y1="210" x2="160" y2="240"/><line x1="200" y1="210" x2="200" y2="240"/><line x1="240" y1="210" x2="240" y2="240"/><line x1="130" y1="100" x2="100" y2="100"/><line x1="130" y1="140" x2="100" y2="140"/><line x1="130" y1="180" x2="100" y2="180"/><line x1="270" y1="100" x2="300" y2="100"/><line x1="270" y1="140" x2="300" y2="140"/><line x1="270" y1="180" x2="300" y2="180"/></g><g stroke="#f3e8ff" stroke-width="2"><line x1="165" y1="105" x2="200" y2="90"/><line x1="200" y1="90" x2="235" y2="110"/><line x1="165" y1="105" x2="175" y2="150"/><line x1="235" y1="110" x2="225" y2="150"/><line x1="175" y1="150" x2="225" y2="150"/><line x1="175" y1="150" x2="165" y2="190"/><line x1="225" y1="150" x2="235" y2="185"/></g><g fill="#f0abfc"><circle cx="165" cy="105" r="8"/><circle cx="200" cy="90" r="8"/><circle cx="235" cy="110" r="8"/><circle cx="175" cy="150" r="8"/><circle cx="225" cy="150" r="8"/><circle cx="165" cy="190" r="8"/><circle cx="235" cy="185" r="8"/></g></svg>
+        <figcaption>Inteligența artificială</figcaption>
+      </figure>
+    </div>
+
+    <h3 id="retele">Rețele și cloud</h3>
+    <div class="gallery">
+      <figure>
+        <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Noduri de rețea conectate între ele"><rect width="400" height="280" fill="#ede9fe"/><g stroke="#7c3aed" stroke-width="4"><line x1="200" y1="140" x2="90" y2="70"/><line x1="200" y1="140" x2="310" y2="70"/><line x1="200" y1="140" x2="110" y2="220"/><line x1="200" y1="140" x2="300" y2="210"/></g><g fill="#6d28d9"><circle cx="200" cy="140" r="26"/><circle cx="90" cy="70" r="16"/><circle cx="310" cy="70" r="16"/><circle cx="110" cy="220" r="16"/><circle cx="300" cy="210" r="16"/></g></svg>
+        <figcaption>Rețele de calculatoare</figcaption>
+      </figure>
+      <figure>
+        <a href="https://en.wikipedia.org/wiki/Cloud_computing" target="_blank" rel="noopener">
+          <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Simbol de nor cu săgeată de încărcare"><rect width="400" height="280" fill="#e0f2fe"/><path d="M120 190h160a50 50 0 0 0 0-100 70 70 0 0 0-130-10 50 50 0 0 0-30 110z" fill="#0284c7"/><path d="M160 150l40-30 40 30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>
+        </a>
+        <figcaption>Calculul în cloud</figcaption>
+      </figure>
+      <figure>
+        <svg class="pic" viewBox="0 0 400 280" role="img" aria-label="Scut cu lacăt, simbol pentru securitatea cibernetică"><rect width="400" height="280" fill="#fee2e2"/><path d="M200 40 L290 70 V150 C290 200 250 230 200 250 C150 230 110 200 110 150 V70 Z" fill="#b91c1c"/><path d="M200 60 L270 84 V148 C270 188 238 212 200 228 C162 212 130 188 130 148 V84 Z" fill="#fecaca"/><rect x="175" y="135" width="50" height="40" rx="6" fill="#b91c1c"/><path d="M185 135v-18a15 15 0 0 1 30 0v18" fill="none" stroke="#b91c1c" stroke-width="8"/><circle cx="200" cy="155" r="6" fill="#fecaca"/></svg>
+        <figcaption>Securitate cibernetică</figcaption>
+      </figure>
+    </div>
+
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+  <section id="video">
+    <h2>Materiale video</h2>
+    <p>Două scurte materiale video explică, într-un mod accesibil, ce se întâmplă în interiorul unui calculator și cum circulă datele pe internet.</p>
+    <div class="videos">
+      <figure>
+        <div class="video-wrap" data-video-id="AkFi90lZmXA" role="button" tabindex="0" aria-label="Redă: Ce se întâmplă în interiorul calculatorului tău">
+          <img class="video-thumb" src="https://i.ytimg.com/vi/AkFi90lZmXA/hqdefault.jpg" alt="" loading="lazy">
+          <span class="play-btn" aria-hidden="true">▶</span>
+        </div>
+        <figcaption>Ce se întâmplă în interiorul calculatorului tău — TED-Ed</figcaption>
+      </figure>
+      <figure>
+        <div class="video-wrap" data-video-id="ewrBalT_eBM" role="button" tabindex="0" aria-label="Redă: Cum funcționează internetul, povestea unui pachet de date">
+          <img class="video-thumb" src="https://i.ytimg.com/vi/ewrBalT_eBM/hqdefault.jpg" alt="" loading="lazy">
+          <span class="play-btn" aria-hidden="true">▶</span>
+        </div>
+        <figcaption>Cum circulă datele pe internet — World Science Festival</figcaption>
+      </figure>
+    </div>
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+  <section id="inscriere">
+    <h2>Înscriere la activitate</h2>
+    <p>Completează formularul pentru a te înscrie la atelierul „Descoperă tehnologiile informaționale” (activitate fictivă). Câmpurile marcate cu * sunt obligatorii.</p>
+
+    <form id="formular" action="#" method="post">
+
+      <fieldset>
+        <legend>Date personale</legend>
+        <div class="camp">
+          <label for="nume">Nume și prenume *</label>
+          <input type="text" id="nume" name="nume" value="Sclifos Ruslan" placeholder="ex: Ion Popescu" required minlength="5" maxlength="60" pattern="\S+\s+\S+.*" title="Scrie numele și prenumele, separate prin spațiu" autocomplete="name">
+        </div>
+        <div class="camp">
+          <label for="data">Data nașterii *</label>
+          <input type="date" id="data" name="data_nasterii" value="2009-02-11" min="1920-01-01" required autocomplete="bday">
+        </div>
+        <fieldset class="optiuni">
+          <legend>Gen *</legend>
+          <label><input type="radio" name="gen" value="feminin" required> Feminin</label>
+          <label><input type="radio" name="gen" value="masculin"> Masculin</label>
+          <label><input type="radio" name="gen" value="nespecificat"> Prefer să nu spun</label>
+        </fieldset>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact și cont</legend>
+        <div class="camp">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" value="ruslansclifos@icloud.com" placeholder="nume@exemplu.com" required autocomplete="email">
+        </div>
+        <div class="camp">
+          <label for="telefon">Număr de telefon *</label>
+          <input type="tel" id="telefon" name="telefon" value="061253480" placeholder="0700 000 000" required pattern="\+?[0-9 ]{9,15}" title="Introdu între 9 și 15 cifre, de exemplu 0700 000 000" autocomplete="tel">
+        </div>
+        <div class="camp">
+          <label for="parola">Parolă *</label>
+          <input type="password" id="parola" name="parola" required minlength="8" maxlength="30" pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,}" title="Cel puțin 8 caractere, cu litere și cifre" autocomplete="new-password">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Despre activitate</legend>
+        <fieldset class="optiuni">
+          <legend>Domenii de interes * (alege cel puțin unul)</legend>
+          <label><input type="checkbox" name="domenii" value="hardware"> Hardware</label>
+          <label><input type="checkbox" name="domenii" value="software"> Software și programare</label>
+          <label><input type="checkbox" name="domenii" value="ai"> Inteligență artificială</label>
+          <label><input type="checkbox" name="domenii" value="retele"> Rețele și cloud</label>
+          <label><input type="checkbox" name="domenii" value="securitate"> Securitate cibernetică</label>
+        </fieldset>
+        <div class="camp">
+          <label for="observatii">Observații</label>
+          <textarea id="observatii" name="observatii" rows="4" maxlength="300" placeholder="Scrie aici dacă ai întrebări sau cerințe speciale (max. 300 de caractere)"></textarea>
+        </div>
+      </fieldset>
+
+      <div class="butoane">
+        <button type="submit">Trimite înscrierea</button>
+        <button type="reset">Resetează formularul</button>
+      </div>
+      <p id="mesaj" role="status" hidden></p>
+    </form>
+
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Date fictive, create pentru demonstrație. Află mai multe <a href="#despre-noi">despre noi</a> în secțiunea de mai jos.</p>
+    <ul>
+      <li><strong>Denumire:</strong> TechNova SRL (fictiv)</li>
+      <li><strong>Adresă:</strong> Str. Inovației nr. 10, Oraș Exemplu</li>
+      <li><strong>Telefon:</strong> <a href="tel:+400700000000">0700 000 000</a></li>
+      <li><strong>E-mail:</strong> <a href="mailto:contact@technova.example">contact@technova.example</a></li>
+      <li><strong>Program:</strong> luni–vineri, 09:00–17:00</li>
+    </ul>
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+  <section id="despre-noi">
+    <h2>Despre noi</h2>
+    <p>TechNova SRL este o firmă fictivă, creată pentru a demonstra un site despre tehnologiile informaționale. Echipa imaginară oferă consultanță în digitalizare, dezvoltare de site-uri și administrarea rețelelor de calculatoare.</p>
+    <p>Pentru standarde și bune practici în dezvoltarea web, vezi <a href="https://www.w3.org/standards/webdesign/htmlcss" target="_blank" rel="noopener">pagina W3C despre standardele web</a>.</p>
+    <a class="back" href="#sus">↑ Înapoi la început</a>
+  </section>
+
+</main>
+
+<footer>© 2026 · Site școlar „Tehnologiile informaționale”</footer>
+
+<script>
+document.querySelectorAll('.video-wrap[data-video-id]').forEach(function (wrap) {
+  function play() {
+    var id = wrap.getAttribute('data-video-id');
+    wrap.innerHTML =
+      '<iframe src="https://www.youtube.com/embed/' + id +
+      '?autoplay=1&rel=0&modestbranding=1&playsinline=1" ' +
+      'title="Player video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+  }
+  wrap.addEventListener('click', play, { once: true });
+  wrap.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); }
+  }, { once: true });
+});
+
+/* Formularul de înscriere */
+var formular = document.getElementById('formular');
+var mesaj = document.getElementById('mesaj');
+
+// data nașterii nu poate fi în viitor
+document.getElementById('data').max = new Date().toISOString().split('T')[0];
+
+function arataMesaj(text, clasa) {
+  mesaj.textContent = text;
+  mesaj.className = clasa;
+  mesaj.hidden = false;
+}
+
+// Butonul „Trimite”: browserul verifică deja câmpurile obligatorii,
+// iar aici verificăm în plus că e bifat cel puțin un domeniu de interes.
+formular.addEventListener('submit', function (e) {
+  e.preventDefault(); // site demonstrativ: datele nu se trimit nicăieri
+  var bifate = formular.querySelectorAll('input[name="domenii"]:checked');
+  if (bifate.length === 0) {
+    arataMesaj('Alege cel puțin un domeniu de interes.', 'eroare');
+    formular.querySelector('input[name="domenii"]').focus();
+    return;
+  }
+  var nume = document.getElementById('nume').value.trim();
+  formular.reset();
+  arataMesaj('Mulțumim, ' + nume + '! Înscrierea a fost trimisă.', 'ok');
+});
+
+// Butonul „Resetează”: golește câmpurile și anunță utilizatorul
+formular.addEventListener('reset', function () {
+  arataMesaj('Formularul a fost resetat.', 'ok');
+});
+</script>
+
+</body>
+</html>
